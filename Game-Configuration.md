@@ -10,3 +10,16 @@ There are defaults sets in this file by the template. In order to change any val
 | register_map | map to show on register page. Enter the filename ofthe map in map folder | filename string | registermap_shinta_europa_400x400.jpg |
 | world_map| little map to be shown for user. Enter the filename ofthe map in map folder | filename string | clanmap_shinta_europa_400x400 |
 | session_default_time | Default session time for the Game for logout to happen (is later modified depending on Game Mode or Premium) | 3600 |
+| mode_apocalypse | Enable game mode Apocalypse | 0 or 1 | 0 |
+| mode_speed | Enable game speed mode to | 0 or 1 | 0 |
+| mode_hispeed | Enable game HI-speed mode to | 0 or 1 | 0 |
+| hw2dev | Enable Development mode ot show more outputs | 0 or 1 | 0 |
+| test_mode | Enable test mode to have more debug output | 0 or 1 | 0 |
+| no_security | Disable Security Features like Login Captcha | 0 or 1 | 1 |
+| sms_service | Disables/Enalbes SMS Support | 0 or 1 | 0 |
+| sms_premium_keyword | Keyword used for SMS sending for recipient | string | HOLY WARS |
+| premium_test_duration | How long is the test duration for Premium | integer | 7 |
+| max_inactivity | Max inactivity before locking account. Enter Math calc here or simply seconds | String | 21*24*3600 |
+| noob_time | Noob Time where attacks can not be done. Enter Math calc here or simply seconds | string | 7 * 24 * 60 * 60 |
+
+
