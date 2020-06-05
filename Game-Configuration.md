@@ -3,7 +3,7 @@ If you want to configure the game like **Game Mode**, production factors or spee
 There are defaults sets in this file by the template. In order to change any value, simply edit the variable in the ansible inventory file and deploy the configuration
 
 | Variable          | Description                                         | Possible Values | Default Value  |
-|-------------------|:--------------------------------------------------------:|----------------:|---------------:|
+|-------------------|:--------------------------------------------------------|----------------:|---------------:|
 | booking_allowed | allow to pre-register to a new starting round | 0 or 1 | 0 |
 | map_default | Default map for the game. Enter the filename ofthe map in map folder | filename string |
 | special_default | map with specialized ressources. Enter the filename ofthe map in map folder | filename string |
