@@ -22,5 +22,7 @@ There are defaults sets in this file by the template. In order to change any val
 | max_inactivity | Max inactivity before locking account. Enter Math calc here or simply seconds | String | 21*24*3600 |
 | noob_time | Noob Time where attacks can not be done. Enter Math calc here or simply seconds | string | 7 * 24 * 60 * 60 |
 | tick| Defines the general TickRate in seconds | integer | 600 |
+| click_bonuspoints| Defines how much bonuspoints a player receives after click_bonuspoints_time passed | integer | 1 |
+| click_bonuspoints_time| Defines after how much time player receives bonuspoints | integer | 3600 |
 
 
