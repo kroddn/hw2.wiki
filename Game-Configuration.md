@@ -4,7 +4,7 @@ There are defaults sets in this file by the template. In order to change any val
 
 | Variable          | Description                                         | Possible Values | Default Value  |
 |:-------------------|:--------------------------------------------------------|:----------------|:---------------|
-| booking_allowed | allow to pre-register to a new starting round | 0 or 1 | 0 |
+| booking_allowed | allow to pre-register to a new starting round | 0 or 1 | Empty |
 | map_default | Default map for the game. Enter the filename ofthe map in map folder | filename string | map_shinta_europa_400x400.png |
 | special_default | map with specialized ressources. Enter the filename ofthe map in map folder | filename string | special_shinta_europa_400x400.png |
 | register_map | map to show on register page. Enter the filename ofthe map in map folder | filename string | registermap_shinta_europa_400x400.jpg |
@@ -13,7 +13,7 @@ There are defaults sets in this file by the template. In order to change any val
 | mode_apocalypse | Enable game mode Apocalypse | 0 or 1 | 0 |
 | mode_speed | Enable game speed mode to | 0 or 1 | 0 |
 | mode_hispeed | Enable game HI-speed mode to | 0 or 1 | 0 |
-| hw2dev | Enable Development mode ot show more outputs | 0 or 1 | 0 |
+| hw2dev | Enable Development mode ot show more outputs | 0 or 1 | Empty |
 | test_mode | Enable test mode to have more debug output | 0 or 1 | 0 |
 | no_security | Disable Security Features like Login Captcha | 0 or 1 | 1 |
 | sms_service | Disables/Enalbes SMS Support | 0 or 1 | 0 |
