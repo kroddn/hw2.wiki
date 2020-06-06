@@ -21,5 +21,6 @@ There are defaults sets in this file by the template. In order to change any val
 | premium_test_duration | How long is the test duration for Premium | integer | 7 |
 | max_inactivity | Max inactivity before locking account. Enter Math calc here or simply seconds | String | 21*24*3600 |
 | noob_time | Noob Time where attacks can not be done. Enter Math calc here or simply seconds | string | 7 * 24 * 60 * 60 |
+| tick| Defines the general TickRate in seconds | integer | 600 |
 
 
