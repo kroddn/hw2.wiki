@@ -1,1 +1,2 @@
-Welcome to the hw2 wiki!
+Contents:
+* [[Configure the Game|Game Configuration]]
